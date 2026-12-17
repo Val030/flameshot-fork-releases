@@ -27,9 +27,7 @@ Flameshot v15.0.0 (master, +14 коммитов после релиза v15.0.0)
 
 Смотрите раздел **[Releases](../../releases/latest)**:
 
-- `Flameshot_portable_v15.0.0-fork-win64.zip` — портативная сборка Windows x64;
-- `Flameshot_source_v15.0.0-fork.zip` — исходный код (выполнение требования GPLv3+);
-- `SHA256SUMS.txt` — контрольные суммы SHA-256.
+- `Flameshot_portable_v15.0.0-fork-win64.zip` — портативная сборка Windows x64.
 
 ## Запуск
 
